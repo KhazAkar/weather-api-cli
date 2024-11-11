@@ -29,8 +29,7 @@ impl Display for Weather {
     fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
         write!(
             f,
-            "
-====BASIC DATA====
+            "====BASIC DATA====
 Town: {}
 Weather: {}
 Last update time: {}
