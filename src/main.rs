@@ -8,6 +8,7 @@ fn main() {
         None => panic!("No town provided"),
     };
     let key = env::var("WEATHER_API_KEY").unwrap_or_default();
-    let weather = Weather::new(key, town);
-    // println!("{}", response["location"]);
+    let mut weather = Weather::new(key, town);
+    weather.read_weather_data();
+    println!("{}", weather);
 }
